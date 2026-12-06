@@ -1,0 +1,9 @@
+commandsPostDeploy:
+  - id: a0410000-hand-over-data-load-0001
+    label: Load handover checklist templates
+    type: data
+    command: ""
+    parameters:
+      sfdmuProject: HeliosHandoverItems
+    runOnlyOnceByOrg: true
+    context: process-deployment-only
